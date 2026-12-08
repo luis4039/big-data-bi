@@ -30,4 +30,4 @@ Repositorio de prácticas del curso IFCT0134 de Ironhack.
 |---|---|---|
 | 01 | Mi repositorio del curso | Este README |
 | 02 | Mi primer notebook | [sesion-02-primer-notebook.ipynb](Practicas/sesion-02-primer-notebook.ipynb) |
-| 02 | Práctica S03 · Cadenas, listas y diccionarios: leyendo CSV, JSON y texto | [sesion_03_ |
+| 02 | Práctica S03 · Cadenas, listas y diccionarios: leyendo CSV, JSON y texto | [sesion_03_tipo_de_datos](Practicas/sesion_03_tipos_de_datos.ipynb)|
